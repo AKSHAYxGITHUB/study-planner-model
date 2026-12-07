@@ -1,0 +1,31 @@
+topic_id,subject,topic_name,difficulty,est_hours,exam_weight
+MA01,Mathematics,Linear Algebra,4,10,0.1887
+MA02,Mathematics,Calculus I,3,9,0.1698
+MA03,Mathematics,Probability,4,8,0.1509
+MA04,Mathematics,Discrete Mathematics,3,7,0.1321
+MA05,Mathematics,Differential Equations,5,11,0.2075
+MA06,Mathematics,Numerical Methods,4,8,0.1509
+PH01,Physics,Classical Mechanics,4,10,0.1852
+PH02,Physics,Thermodynamics,3,8,0.1481
+PH03,Physics,Waves and Optics,3,7,0.1296
+PH04,Physics,Electromagnetism,5,12,0.2222
+PH05,Physics,Modern Physics,4,9,0.1667
+PH06,Physics,Semiconductor Physics,4,8,0.1481
+CH01,Chemistry,Atomic Structure,2,6,0.1176
+CH02,Chemistry,Chemical Bonding,3,8,0.1569
+CH03,Chemistry,Thermochemistry,4,9,0.1765
+CH04,Chemistry,Organic Reactions,5,12,0.2353
+CH05,Chemistry,Electrochemistry,4,9,0.1765
+CH06,Chemistry,Polymer Chemistry,3,7,0.1373
+CO01,Computer Science,Programming Fundamentals,2,6,0.1053
+CO02,Computer Science,Data Structures,4,11,0.193
+CO03,Computer Science,Algorithm Design,5,12,0.2105
+CO04,Computer Science,Database Systems,3,9,0.1579
+CO05,Computer Science,Operating Systems,4,10,0.1754
+CO06,Computer Science,Computer Networks,4,9,0.1579
+EN01,English,Grammar and Syntax,2,5,0.1282
+EN02,English,Reading Comprehension,2,5,0.1282
+EN03,English,Academic Writing,3,8,0.2051
+EN04,English,Technical Communication,3,7,0.1795
+EN05,English,Presentation Skills,2,6,0.1538
+EN06,English,Critical Analysis,4,8,0.2051

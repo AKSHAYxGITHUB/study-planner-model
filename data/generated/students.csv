@@ -1,0 +1,201 @@
+student_id,student_name,age,gender,department,attendance_pct,Mathematics,Physics,Chemistry,Computer Science,English,total_marks,average_mark,grade,status,performance_category,is_at_risk,engagement
+STU001,Aarav Sharma,20,Male,Computer Science,88,85,78,92,88,81,424,84.8,A,Pass,High Performer,0,0.9135
+STU002,Ananya Verma,19,Female,Electrical Eng,92,95,91,89,94,90,459,91.8,A+,Pass,Top Scorer,0,0.8056
+STU003,Rohan Gupta,21,Male,Mechanical Eng,65,42,38,55,48,60,243,48.6,F,Fail,At Risk,1,0.7325
+STU004,Priya Nair,20,Female,Computer Science,78,68,72,65,70,74,349,69.8,B,Pass,Average,0,0.8835
+STU005,Vikram Singh,22,Male,Civil Eng,54,30,42,35,40,51,198,39.6,F,Fail,At Risk,1,0.3254
+STU006,Ishita Patel,19,Female,Information Tech,85,88,81,84,90,82,425,85.0,A,Pass,High Performer,0,0.7068
+STU007,Aditya Rao,20,Male,Electronics,72,55,62,58,64,60,299,59.8,C,Pass,Average,0,0.7341
+STU008,Sanya Kapoor,21,Female,Computer Science,94,91,88,95,92,89,455,91.0,A+,Pass,Top Scorer,0,0.9052
+STU009,Karan Joshi,20,Male,Mechanical Eng,61,38,45,40,52,48,223,44.6,F,Fail,At Risk,1,0.6082
+STU010,Diya Reddy,19,Female,Information Tech,89,82,85,79,88,84,418,83.6,A,Pass,High Performer,0,0.7962
+STU011,Siddharth Mehta,22,Male,Electrical Eng,70,60,58,64,62,65,309,61.8,B,Pass,Average,0,0.7967
+STU012,Rhea Sundaram,20,Female,Civil Eng,81,74,70,76,78,75,373,74.6,B,Pass,Above Average,0,0.8956
+STU013,Varun Das,21,Male,Computer Science,96,98,94,96,99,92,479,95.8,A+,Pass,Top Scorer,0,0.9673
+STU014,Kavya Pillai,19,Female,Electronics,68,48,52,44,58,56,258,51.6,C,Pass,Average,0,0.804
+STU015,Aman Saxena,20,Male,Information Tech,58,35,40,32,45,42,194,38.8,F,Fail,At Risk,1,0.6314
+STU016,Sneha Kulkarni,21,Female,Mechanical Eng,87,80,84,82,86,88,420,84.0,A,Pass,High Performer,0,0.7755
+STU017,Kabir Bhat,20,Male,Civil Eng,76,65,68,62,66,70,331,66.2,B,Pass,Average,0,0.8006
+STU018,Neha Choudhury,19,Female,Electrical Eng,91,89,92,87,90,91,449,89.8,A,Pass,High Performer,0,0.8045
+STU019,Yash Deshmukh,22,Male,Computer Science,63,40,36,48,50,52,226,45.2,F,Fail,At Risk,1,0.7266
+STU020,Tanvi Agarwal,20,Female,Information Tech,83,76,78,80,82,79,395,79.0,B,Pass,Above Average,0,0.8245
+STU021,Rahul Sen,21,Male,Electronics,79,70,73,68,75,72,358,71.6,B,Pass,Above Average,0,0.7697
+STU022,Pooja Pandey,19,Female,Civil Eng,52,28,35,40,38,45,186,37.2,F,Fail,At Risk,1,0.4451
+STU023,Devansh Roy,20,Male,Computer Science,90,88,86,90,92,87,443,88.6,A,Pass,High Performer,0,1.0
+STU024,Meera Iyer,21,Female,Electrical Eng,86,82,80,85,83,86,416,83.2,A,Pass,High Performer,0,0.843
+STU025,Harsh Vardhan,22,Male,Mechanical Eng,74,62,65,60,68,64,319,63.8,B,Pass,Average,0,0.6929
+STU026,Riddhika Shetty,19,Female,Information Tech,95,94,96,92,95,93,470,94.0,A+,Pass,Top Scorer,0,0.9113
+STU027,Gaurav Misra,20,Male,Electronics,67,50,48,54,58,52,262,52.4,C,Pass,Average,0,0.7286
+STU028,Tara Mukherjee,21,Female,Computer Science,88,84,86,88,85,89,432,86.4,A,Pass,High Performer,0,0.9202
+STU029,Nikhil Bose,20,Male,Civil Eng,59,33,41,38,42,46,200,40.0,F,Fail,At Risk,1,0.6354
+STU030,Anish Giri,19,Male,Information Tech,82,78,75,81,79,80,393,78.6,B,Pass,Above Average,0,0.8674
+STU031,Kriti Menon,21,Female,Electrical Eng,77,69,71,68,74,73,355,71.0,B,Pass,Above Average,0,1.0
+STU032,Dhruv Thakur,20,Male,Mechanical Eng,93,92,90,94,91,89,456,91.2,A+,Pass,Top Scorer,0,0.8853
+STU033,Shreya Bhattacharya,22,Female,Computer Science,62,45,50,42,55,50,242,48.4,F,Fail,At Risk,1,0.5637
+STU034,Manish Kumar,19,Male,Electronics,80,72,74,76,78,73,373,74.6,B,Pass,Above Average,0,0.7105
+STU035,Bhavna Sethi,20,Female,Information Tech,89,86,88,84,87,85,430,86.0,A,Pass,High Performer,0,0.9578
+STU036,Ritik Bansal,21,Male,Civil Eng,71,58,60,62,64,61,305,61.0,B,Pass,Average,0,0.8342
+STU037,Ankita Nambiar,20,Female,Computer Science,97,96,98,95,97,94,480,96.0,A+,Pass,Top Scorer,0,0.9575
+STU038,Pranav Kulkarni,19,Male,Electrical Eng,64,41,39,48,46,50,224,44.8,F,Fail,At Risk,1,0.5476
+STU039,Simran Kaur,22,Female,Mechanical Eng,84,79,82,80,83,81,405,81.0,A,Pass,High Performer,0,0.7493
+STU040,Abhinav Dutt,20,Male,Information Tech,75,66,68,70,67,69,340,68.0,B,Pass,Average,0,0.8216
+STU041,Nisha Chawla,21,Female,Electronics,56,32,38,35,42,40,187,37.4,F,Fail,At Risk,1,0.6418
+STU042,Madhav Sharma,19,Male,Computer Science,91,90,88,92,89,93,452,90.4,A+,Pass,Top Scorer,0,0.9697
+STU043,Rhea Chopra,20,Female,Civil Eng,82,75,77,73,80,78,383,76.6,B,Pass,Above Average,0,0.7468
+STU044,Sameer Gill,21,Male,Electrical Eng,69,56,54,60,58,62,290,58.0,C,Pass,Average,0,0.7155
+STU045,Trisha Jain,20,Female,Information Tech,88,83,85,87,84,86,425,85.0,A,Pass,High Performer,0,0.8928
+STU046,Alok Tripathi,19,Male,Mechanical Eng,73,62,64,66,65,68,325,65.0,B,Pass,Average,0,0.7541
+STU047,Vaishnavi S,22,Female,Computer Science,93,91,94,89,95,92,461,92.2,A+,Pass,Top Scorer,0,1.0
+STU048,Tushar Saxena,20,Male,Electronics,60,39,43,36,48,44,210,42.0,F,Fail,At Risk,1,0.6246
+STU049,Swati Reddy,21,Female,Civil Eng,78,70,72,74,71,75,362,72.4,B,Pass,Above Average,0,0.8547
+STU050,Ayush Pandey,19,Male,Information Tech,85,81,79,83,85,82,410,82.0,A,Pass,High Performer,0,0.8574
+STU051,Divya Kashyap,20,Female,Electrical Eng,87,84,86,82,88,85,425,85.0,A,Pass,High Performer,0,0.9018
+STU052,Kartik Varma,22,Male,Computer Science,66,52,50,56,54,58,270,54.0,C,Pass,Average,0,0.7294
+STU053,Nandini Das,19,Female,Mechanical Eng,92,89,91,93,90,94,457,91.4,A+,Pass,Top Scorer,0,0.7597
+STU054,Prakash Sinha,21,Male,Electronics,53,29,34,31,40,38,172,34.4,F,Fail,At Risk,1,0.4948
+STU055,Pallavi Hedge,20,Female,Information Tech,81,73,75,78,76,80,382,76.4,B,Pass,Above Average,0,0.7583
+STU056,Roshan Yadav,19,Male,Civil Eng,70,61,63,59,65,62,310,62.0,B,Pass,Average,0,0.6297
+STU057,Jahnvi Malhotra,22,Female,Computer Science,89,86,88,85,90,87,436,87.2,A,Pass,High Performer,0,0.8597
+STU058,Saurabh Anand,20,Male,Electrical Eng,76,68,70,65,72,69,344,68.8,B,Pass,Average,0,0.9244
+STU059,Srishti Mittal,21,Female,Mechanical Eng,95,93,96,94,92,95,470,94.0,A+,Pass,Top Scorer,0,0.8548
+STU060,Gaurang Prabhu,19,Male,Information Tech,62,44,40,49,48,51,232,46.4,F,Fail,At Risk,1,0.7265
+STU061,Aakanksha Roy,20,Female,Electronics,83,78,80,76,81,82,397,79.4,B,Pass,Above Average,0,0.6449
+STU062,Mayank Rastogi,22,Male,Civil Eng,77,69,71,67,73,70,350,70.0,B,Pass,Above Average,0,0.7332
+STU063,Charu Bisht,19,Female,Computer Science,90,88,85,91,89,87,440,88.0,A,Pass,High Performer,0,0.9179
+STU064,Deepak Tiwari,21,Male,Electrical Eng,57,34,36,41,39,43,193,38.6,F,Fail,At Risk,1,0.6345
+STU065,Esha Som,20,Female,Information Tech,86,81,83,85,82,84,415,83.0,A,Pass,High Performer,0,0.9382
+STU066,Farhan Ahmed,19,Male,Mechanical Eng,72,63,65,60,68,66,322,64.4,B,Pass,Average,0,0.8073
+STU067,Garima Vyas,22,Female,Electronics,94,92,90,95,93,91,461,92.2,A+,Pass,Top Scorer,0,0.9016
+STU068,Hemant Solanki,20,Male,Computer Science,68,54,58,52,60,56,280,56.0,C,Pass,Average,0,0.6291
+STU069,Ira Kulkarni,21,Female,Civil Eng,80,74,76,78,75,77,380,76.0,B,Pass,Above Average,0,0.8944
+STU070,Jaideep Somani,19,Male,Information Tech,88,82,84,86,88,83,423,84.6,A,Pass,High Performer,0,0.859
+STU071,Komal Dewangan,20,Female,Electrical Eng,65,48,50,45,52,55,250,50.0,C,Pass,Average,0,0.5097
+STU072,Lalit Chordia,22,Male,Mechanical Eng,91,88,90,89,92,87,446,89.2,A,Pass,High Performer,0,0.7853
+STU073,Mansi Wagh,19,Female,Computer Science,55,31,37,33,40,42,183,36.6,F,Fail,At Risk,1,0.4489
+STU074,Naman Ojha,21,Male,Electronics,79,71,73,75,72,74,365,73.0,B,Pass,Above Average,0,0.8447
+STU075,Ojasvi Rathore,20,Female,Information Tech,87,83,85,81,86,84,419,83.8,A,Pass,High Performer,0,0.8857
+STU076,Parth Sarathi,19,Male,Civil Eng,73,65,62,68,64,67,326,65.2,B,Pass,Average,0,0.806
+STU077,Payal Mahajan,22,Female,Electrical Eng,96,95,97,93,96,94,475,95.0,A+,Pass,Top Scorer,0,0.913
+STU078,Raghav Chabra,20,Male,Computer Science,61,42,39,47,45,49,222,44.4,F,Fail,At Risk,1,0.6274
+STU079,Ritu Sengupta,21,Female,Mechanical Eng,84,78,80,82,79,83,402,80.4,A,Pass,High Performer,0,0.9088
+STU080,Sahil Banga,19,Male,Information Tech,78,69,72,70,75,71,357,71.4,B,Pass,Above Average,0,0.746
+STU081,Tanya Tandon,20,Female,Electronics,89,85,87,83,88,86,429,85.8,A,Pass,High Performer,0,0.9402
+STU082,Uday Vir,22,Male,Civil Eng,58,36,40,34,44,41,195,39.0,F,Fail,At Risk,1,0.5072
+STU083,Urvi Parekh,19,Female,Computer Science,92,90,88,93,91,89,451,90.2,A+,Pass,Top Scorer,0,0.8801
+STU084,Vineet Nagpal,21,Male,Electrical Eng,75,67,69,64,71,68,339,67.8,B,Pass,Average,0,0.708
+STU085,Yashasvi Tomar,20,Female,Information Tech,81,75,77,79,78,80,389,77.8,B,Pass,Above Average,0,0.6785
+STU086,Zaid Khan,19,Male,Mechanical Eng,69,58,56,62,60,63,299,59.8,C,Pass,Average,0,0.7436
+STU087,Aditi Sancheti,22,Female,Electronics,86,81,83,84,82,85,415,83.0,A,Pass,High Performer,0,0.8084
+STU088,Bhavesh Lad,20,Male,Computer Science,93,91,95,90,92,94,462,92.4,A+,Pass,Top Scorer,0,0.9314
+STU089,Chetna Saini,21,Female,Civil Eng,63,43,47,40,51,48,229,45.8,F,Fail,At Risk,1,0.6829
+STU090,Dhiraj Kakani,19,Male,Information Tech,77,70,72,68,74,71,355,71.0,B,Pass,Above Average,0,0.8191
+STU091,Eshaani Kaul,20,Female,Electrical Eng,88,84,86,82,87,85,424,84.8,A,Pass,High Performer,0,0.9532
+STU092,Feroz Shaik,22,Male,Mechanical Eng,54,30,35,38,41,39,183,36.6,F,Fail,At Risk,1,0.5292
+STU093,Gauri Somvanshi,19,Female,Computer Science,90,87,89,91,88,92,447,89.4,A,Pass,High Performer,0,0.8534
+STU094,Hardik Patel,21,Male,Electronics,72,64,66,61,68,65,324,64.8,B,Pass,Average,0,0.7112
+STU095,Ishaan Verma,20,Male,Information Tech,85,80,82,84,81,83,410,82.0,A,Pass,High Performer,0,0.6644
+STU096,Jyoti Upadhyay,19,Female,Civil Eng,79,72,74,70,76,73,364,72.8,B,Pass,Above Average,0,0.6308
+STU097,Kunal Trehan,22,Male,Electrical Eng,94,92,96,91,93,95,467,93.4,A+,Pass,Top Scorer,0,0.7945
+STU098,Lipi Bhasin,20,Female,Computer Science,60,38,42,39,46,43,208,41.6,F,Fail,At Risk,1,0.4903
+STU099,Mihir Merchant,21,Male,Mechanical Eng,82,76,78,80,77,79,390,78.0,B,Pass,Above Average,0,0.864
+STU100,Nidhi Bhandari,19,Female,Information Tech,87,82,84,86,83,85,420,84.0,A,Pass,High Performer,0,0.7704
+STU101,Omkar Deshpande,20,Male,Electronics,71,61,63,59,66,62,311,62.2,B,Pass,Average,0,0.6684
+STU102,Prachi Salunkhe,22,Female,Civil Eng,89,85,87,84,88,86,430,86.0,A,Pass,High Performer,0,1.0
+STU103,Qasim Ali,19,Male,Computer Science,96,94,93,97,95,92,471,94.2,A+,Pass,Top Scorer,0,0.9208
+STU104,Radhika Apte,21,Female,Electrical Eng,62,44,48,41,53,49,235,47.0,F,Fail,At Risk,1,0.7011
+STU105,Shashank Vyas,20,Male,Information Tech,78,71,73,69,75,72,360,72.0,B,Pass,Above Average,0,0.6773
+STU106,Tripti Dimri,19,Female,Mechanical Eng,83,78,80,81,79,82,400,80.0,A,Pass,High Performer,0,0.8074
+STU107,Utkarsh Rai,22,Male,Electronics,57,33,39,36,43,40,191,38.2,F,Fail,At Risk,1,0.4655
+STU108,Vidya Balan,20,Female,Computer Science,91,89,87,92,90,88,446,89.2,A,Pass,High Performer,0,0.8727
+STU109,Waqar Younis,21,Male,Civil Eng,74,66,68,63,70,67,334,66.8,B,Pass,Average,0,0.8324
+STU110,Yamini Sharma,19,Female,Electrical Eng,80,74,76,72,78,75,375,75.0,B,Pass,Above Average,0,0.61
+STU111,Zubair Ahmed,20,Male,Information Tech,86,80,82,85,83,81,411,82.2,A,Pass,High Performer,0,0.9078
+STU112,Anushka Sharma,22,Female,Mechanical Eng,93,91,89,94,92,90,456,91.2,A+,Pass,Top Scorer,0,0.9562
+STU113,Bhuvan Bam,19,Male,Electronics,61,40,45,38,49,46,218,43.6,F,Fail,At Risk,1,0.5446
+STU114,Chitrangada Singh,21,Female,Computer Science,79,72,74,77,73,76,372,74.4,B,Pass,Above Average,0,0.6309
+STU115,Danish Sait,20,Male,Civil Eng,88,82,84,86,85,83,420,84.0,A,Pass,High Performer,0,0.8879
+STU116,Ekta Kapoor,19,Female,Information Tech,70,62,60,65,63,66,316,63.2,B,Pass,Average,0,0.6418
+STU117,Gautam Gambhir,22,Male,Electrical Eng,84,79,81,78,83,80,403,80.6,A,Pass,High Performer,0,0.8656
+STU118,Hina Khan,20,Female,Mechanical Eng,52,29,33,30,38,36,166,33.2,F,Fail,At Risk,1,0.5224
+STU119,Irfan Pathan,21,Male,Computer Science,95,93,91,96,94,92,466,93.2,A+,Pass,Top Scorer,0,1.0
+STU120,Jacqueline F,19,Female,Electronics,76,68,70,66,72,69,345,69.0,B,Pass,Average,0,0.7337
+STU121,Kapil Sharma,20,Male,Information Tech,82,77,75,80,78,79,389,77.8,B,Pass,Above Average,0,0.7074
+STU122,Lata Mangeshkar,22,Female,Civil Eng,90,88,86,91,89,87,441,88.2,A,Pass,High Performer,0,0.9197
+STU123,Mohit Suri,19,Male,Electrical Eng,63,45,42,48,50,47,232,46.4,F,Fail,At Risk,1,0.6542
+STU124,Nargis Fakhri,21,Female,Computer Science,87,81,83,85,82,86,417,83.4,A,Pass,High Performer,0,1.0
+STU125,Om Puri,20,Male,Mechanical Eng,73,64,66,61,68,65,324,64.8,B,Pass,Average,0,0.8219
+STU126,Pooja Hegde,19,Female,Information Tech,85,80,82,84,81,83,410,82.0,A,Pass,High Performer,0,0.8893
+STU127,Rahul Dravid,22,Male,Electronics,97,96,98,95,97,94,480,96.0,A+,Pass,Top Scorer,0,1.0
+STU128,Suresh Raina,20,Male,Civil Eng,59,35,39,33,42,40,189,37.8,F,Fail,At Risk,1,0.4592
+STU129,Tamannaah B,21,Female,Computer Science,81,75,77,79,76,78,386,77.2,B,Pass,Above Average,0,0.7396
+STU130,Upendra Rao,19,Male,Electrical Eng,78,70,72,68,74,71,355,71.0,B,Pass,Above Average,0,0.6781
+STU131,Vidya Sinha,20,Female,Information Tech,89,84,86,83,88,85,426,85.2,A,Pass,High Performer,0,0.8471
+STU132,Zaheer Khan,22,Male,Mechanical Eng,71,62,64,59,66,63,314,62.8,B,Pass,Average,0,0.5586
+STU133,Aisha Takia,19,Female,Electronics,92,90,88,93,91,89,451,90.2,A+,Pass,Top Scorer,0,0.9899
+STU134,Bipasha Basu,21,Female,Civil Eng,56,31,37,34,40,38,180,36.0,F,Fail,At Risk,1,0.5356
+STU135,Cheteshwar P,20,Male,Computer Science,83,78,80,76,81,79,394,78.8,B,Pass,Above Average,0,0.6682
+STU136,Dino Morea,19,Male,Electrical Eng,75,67,69,65,71,68,339,67.8,B,Pass,Average,0,0.6383
+STU137,Esha Deol,22,Female,Information Tech,88,83,85,82,87,84,421,84.2,A,Pass,High Performer,0,0.9145
+STU138,Genelia D,20,Female,Mechanical Eng,94,92,90,95,93,91,461,92.2,A+,Pass,Top Scorer,0,1.0
+STU139,Harbhajan S,21,Male,Electronics,64,43,47,40,51,48,229,45.8,F,Fail,At Risk,1,0.8596
+STU140,Ileana D,19,Female,Computer Science,80,73,75,78,76,74,376,75.2,B,Pass,Above Average,0,1.0
+STU141,Javed Ali,20,Male,Civil Eng,77,69,71,67,73,70,350,70.0,B,Pass,Above Average,0,0.8156
+STU142,Kiara Advani,22,Female,Information Tech,86,81,83,85,82,84,415,83.0,A,Pass,High Performer,0,0.7512
+STU143,Lokesh Rahul,19,Male,Electrical Eng,58,34,38,32,44,40,188,37.6,F,Fail,At Risk,1,0.3455
+STU144,Malaika Arora,21,Female,Mechanical Eng,91,88,86,92,90,87,444,88.8,A,Pass,High Performer,0,0.9394
+STU145,Nitin Gadkari,20,Male,Electronics,72,63,65,60,68,66,322,64.4,B,Pass,Average,0,0.6306
+STU146,Omi Vaidya,19,Male,Computer Science,85,80,82,84,81,83,410,82.0,A,Pass,High Performer,0,0.8043
+STU147,Parineeti C,22,Female,Civil Eng,79,72,74,70,76,73,364,72.8,B,Pass,Above Average,0,0.7227
+STU148,Remo D Souza,20,Male,Information Tech,96,94,95,97,93,96,471,94.2,A+,Pass,Top Scorer,0,0.9445
+STU149,Sonam Kapoor,21,Female,Electrical Eng,61,39,43,36,48,44,210,42.0,F,Fail,At Risk,1,0.7273
+STU150,Tiger Shroff,19,Male,Mechanical Eng,82,76,78,80,77,79,390,78.0,B,Pass,Above Average,0,0.8373
+STU151,Urvashi Rautela,20,Female,Electronics,87,82,84,86,83,85,420,84.0,A,Pass,High Performer,0,0.8526
+STU152,Varun Dhawan,22,Male,Computer Science,71,61,63,59,66,62,311,62.2,B,Pass,Average,0,0.5961
+STU153,Yami Gautam,19,Female,Civil Eng,89,85,87,84,88,86,430,86.0,A,Pass,High Performer,0,0.7058
+STU154,Zareen Khan,21,Female,Information Tech,55,30,34,32,41,38,175,35.0,F,Fail,At Risk,1,0.4965
+STU155,Ayushmann K,20,Male,Electrical Eng,93,91,89,94,92,90,456,91.2,A+,Pass,Top Scorer,0,0.9241
+STU156,Bhumi Pednekar,19,Female,Mechanical Eng,78,71,73,69,75,72,360,72.0,B,Pass,Above Average,0,0.9745
+STU157,Chunky Pandey,22,Male,Electronics,62,44,48,41,53,49,235,47.0,F,Fail,At Risk,1,0.6343
+STU158,Disha Patani,20,Female,Computer Science,90,88,86,91,89,87,441,88.2,A,Pass,High Performer,0,1.0
+STU159,Emraan Hashmi,21,Male,Civil Eng,74,66,68,63,70,67,334,66.8,B,Pass,Average,0,0.6851
+STU160,Fatima Sana,19,Female,Information Tech,81,75,77,79,76,78,386,77.2,B,Pass,Above Average,0,0.6797
+STU161,Gulshan Grover,20,Male,Electrical Eng,86,80,82,85,83,81,411,82.2,A,Pass,High Performer,0,0.7538
+STU162,Huma Qureshi,22,Female,Mechanical Eng,57,33,39,36,43,40,191,38.2,F,Fail,At Risk,1,0.4902
+STU163,Ishaan Khatter,19,Male,Electronics,92,89,91,93,90,94,457,91.4,A+,Pass,Top Scorer,0,1.0
+STU164,Janhvi Kapoor,21,Female,Computer Science,80,74,76,72,78,75,375,75.0,B,Pass,Above Average,0,0.7096
+STU165,Kartik Aaryan,20,Male,Civil Eng,85,80,82,84,81,83,410,82.0,A,Pass,High Performer,0,0.9422
+STU166,Kriti Sanon,19,Female,Information Tech,95,93,91,96,94,92,466,93.2,A+,Pass,Top Scorer,0,0.8507
+STU167,Manoj Bajpayee,22,Male,Electrical Eng,63,42,46,40,50,47,225,45.0,F,Fail,At Risk,1,0.7325
+STU168,Nushrratt B,20,Female,Mechanical Eng,77,70,72,68,74,71,355,71.0,B,Pass,Above Average,0,0.8123
+STU169,Pankaj Tripathi,21,Male,Electronics,88,83,85,82,87,84,421,84.2,A,Pass,High Performer,0,0.8628
+STU170,Rajkummar Rao,19,Male,Computer Science,91,88,86,92,90,87,444,88.8,A,Pass,High Performer,0,0.9055
+STU171,Radhika Madan,20,Female,Civil Eng,59,35,39,33,42,40,189,37.8,F,Fail,At Risk,1,0.518
+STU172,Siddhant C,22,Male,Information Tech,83,77,75,80,78,79,389,77.8,B,Pass,Above Average,0,0.8791
+STU173,Taapsee Pannu,19,Female,Electrical Eng,89,84,86,83,88,85,426,85.2,A,Pass,High Performer,0,0.84
+STU174,Vicky Kaushal,21,Male,Mechanical Eng,94,92,90,95,93,91,461,92.2,A+,Pass,Top Scorer,0,0.8052
+STU175,Yami Gautam,20,Female,Electronics,72,63,65,60,68,66,322,64.4,B,Pass,Average,0,0.5794
+STU176,Abhay Deol,19,Male,Computer Science,76,68,70,66,72,69,345,69.0,B,Pass,Average,0,0.779
+STU177,Bumi Pednekar,22,Female,Civil Eng,84,79,81,78,83,80,403,80.6,A,Pass,High Performer,0,1.0
+STU178,Chitrangada Singh,20,Female,Information Tech,58,34,38,32,44,40,188,37.6,F,Fail,At Risk,1,0.5976
+STU179,Diljit Dosanjh,21,Male,Electrical Eng,90,88,86,91,89,87,441,88.2,A,Pass,High Performer,0,0.8869
+STU180,Esha Gupta,19,Female,Mechanical Eng,79,72,74,70,76,73,364,72.8,B,Pass,Above Average,0,0.8214
+STU181,Farhan Akhtar,20,Male,Electronics,87,82,84,86,83,85,420,84.0,A,Pass,High Performer,0,1.0
+STU182,Govinda Ahuja,22,Male,Computer Science,61,40,44,37,48,45,215,43.0,F,Fail,At Risk,1,0.6341
+STU183,Huma Qureshi,19,Female,Civil Eng,82,76,78,80,77,79,390,78.0,B,Pass,Above Average,0,0.7748
+STU184,Irrfan Khan,21,Male,Information Tech,97,96,98,95,97,94,480,96.0,A+,Pass,Top Scorer,0,1.0
+STU185,Juhi Chawla,20,Female,Electrical Eng,75,67,69,65,71,68,339,67.8,B,Pass,Average,0,0.7972
+STU186,Konkona Sen,19,Female,Mechanical Eng,86,81,83,85,82,84,415,83.0,A,Pass,High Performer,0,1.0
+STU187,Lucky Ali,22,Male,Electronics,54,30,34,32,41,38,175,35.0,F,Fail,At Risk,1,0.5602
+STU188,Madhuri Dixit,20,Female,Computer Science,93,91,89,94,92,90,456,91.2,A+,Pass,Top Scorer,0,0.7953
+STU189,Naseeruddin Shah,21,Male,Civil Eng,71,61,63,59,66,62,311,62.2,B,Pass,Average,0,0.5595
+STU190,Pooja Bhatt,19,Female,Information Tech,88,83,85,82,87,84,421,84.2,A,Pass,High Performer,0,1.0
+STU191,R Madhavan,20,Male,Electrical Eng,91,88,86,92,90,87,444,88.8,A,Pass,High Performer,0,1.0
+STU192,Sushmita Sen,22,Female,Mechanical Eng,63,42,46,40,50,47,225,45.0,F,Fail,At Risk,1,0.6103
+STU193,Tabu Hashmi,19,Female,Electronics,80,74,76,72,78,75,375,75.0,B,Pass,Above Average,0,0.7578
+STU194,Urmila Matondkar,21,Female,Computer Science,85,80,82,84,81,83,410,82.0,A,Pass,High Performer,0,1.0
+STU195,Vivek Oberoi,20,Male,Civil Eng,77,70,72,68,74,71,355,71.0,B,Pass,Above Average,0,0.6482
+STU196,Waheeda Rehman,19,Female,Information Tech,95,93,91,96,94,92,466,93.2,A+,Pass,Top Scorer,0,0.8516
+STU197,Yaminisree K,22,Female,Electrical Eng,57,33,39,36,43,40,191,38.2,F,Fail,At Risk,1,0.6408
+STU198,Zeenat Aman,20,Female,Mechanical Eng,89,84,86,83,88,85,426,85.2,A,Pass,High Performer,0,0.8466
+STU199,Anupam Kher,21,Male,Electronics,74,66,68,63,70,67,334,66.8,B,Pass,Average,0,0.7394
+STU200,Boman Irani,19,Male,Computer Science,92,89,91,93,90,94,457,91.4,A+,Pass,Top Scorer,0,0.902

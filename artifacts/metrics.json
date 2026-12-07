@@ -1,0 +1,242 @@
+{
+  "risk": {
+    "behaviour": {
+      "name": "Behaviour only",
+      "features": [
+        "avg_weekly_hours",
+        "total_hours",
+        "study_consistency",
+        "active_weeks",
+        "recent_4w_hours",
+        "hours_trend",
+        "focus_mean",
+        "subject_balance",
+        "quiz_mean",
+        "quiz_latest_mean",
+        "quiz_best_mean",
+        "quiz_trend",
+        "topics_attempted",
+        "topics_mastered",
+        "weak_topic_count",
+        "retry_rate"
+      ],
+      "cv_accuracy": 0.925,
+      "cv_precision": 0.8205,
+      "cv_recall": 0.8,
+      "cv_f1": 0.8101,
+      "cv_roc_auc": 0.9123,
+      "test_accuracy": 0.94,
+      "test_roc_auc": 0.9825,
+      "confusion": [
+        [
+          39,
+          1
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "importance": {
+        "quiz_best_mean": 0.1135,
+        "focus_mean": 0.0309,
+        "quiz_latest_mean": 0.0142,
+        "avg_weekly_hours": 0.0044,
+        "total_hours": 0.004,
+        "retry_rate": 0.003,
+        "recent_4w_hours": 0.0024,
+        "quiz_mean": 0.0021,
+        "topics_attempted": 0.002,
+        "study_consistency": 0.0006,
+        "active_weeks": 0.0,
+        "hours_trend": 0.0,
+        "subject_balance": 0.0,
+        "quiz_trend": -0.0,
+        "weak_topic_count": -0.0029,
+        "topics_mastered": -0.0044
+      }
+    },
+    "with_attendance": {
+      "name": "Behaviour + attendance",
+      "features": [
+        "avg_weekly_hours",
+        "total_hours",
+        "study_consistency",
+        "active_weeks",
+        "recent_4w_hours",
+        "hours_trend",
+        "focus_mean",
+        "subject_balance",
+        "quiz_mean",
+        "quiz_latest_mean",
+        "quiz_best_mean",
+        "quiz_trend",
+        "topics_attempted",
+        "topics_mastered",
+        "weak_topic_count",
+        "retry_rate",
+        "attendance_pct"
+      ],
+      "cv_accuracy": 0.98,
+      "cv_precision": 0.95,
+      "cv_recall": 0.95,
+      "cv_f1": 0.95,
+      "cv_roc_auc": 0.9809,
+      "test_accuracy": 1.0,
+      "test_roc_auc": 1.0,
+      "confusion": [
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "importance": {
+        "attendance_pct": 0.5489,
+        "avg_weekly_hours": 0.0,
+        "total_hours": 0.0,
+        "study_consistency": 0.0,
+        "active_weeks": 0.0,
+        "recent_4w_hours": 0.0,
+        "hours_trend": 0.0,
+        "focus_mean": 0.0,
+        "subject_balance": 0.0,
+        "quiz_mean": 0.0,
+        "quiz_latest_mean": 0.0,
+        "quiz_best_mean": 0.0,
+        "quiz_trend": 0.0,
+        "topics_attempted": 0.0,
+        "topics_mastered": 0.0,
+        "weak_topic_count": 0.0,
+        "retry_rate": 0.0
+      }
+    }
+  },
+  "score": {
+    "features": [
+      "avg_weekly_hours",
+      "total_hours",
+      "study_consistency",
+      "active_weeks",
+      "recent_4w_hours",
+      "hours_trend",
+      "focus_mean",
+      "subject_balance",
+      "quiz_mean",
+      "quiz_latest_mean",
+      "quiz_best_mean",
+      "quiz_trend",
+      "topics_attempted",
+      "topics_mastered",
+      "weak_topic_count",
+      "retry_rate"
+    ],
+    "test_r2": 0.6918,
+    "test_mae": 6.878,
+    "test_rmse": 8.58,
+    "target_mean": 71.36
+  },
+  "personas": {
+    "k": 4,
+    "silhouette": 0.2601,
+    "by_k": {
+      "3": 0.2408,
+      "4": 0.2601,
+      "5": 0.2046,
+      "6": 0.1718
+    },
+    "profile": {
+      "0": {
+        "avg_weekly_hours": 15.29,
+        "total_hours": 183.46,
+        "study_consistency": 0.73,
+        "active_weeks": 11.79,
+        "recent_4w_hours": 67.58,
+        "hours_trend": 0.47,
+        "focus_mean": 3.78,
+        "subject_balance": 0.99,
+        "quiz_mean": 49.48,
+        "quiz_latest_mean": 48.64,
+        "quiz_best_mean": 53.81,
+        "quiz_trend": 0.08,
+        "topics_attempted": 22.66,
+        "topics_mastered": 4.83,
+        "weak_topic_count": 17.83,
+        "retry_rate": 2.03,
+        "average_mark": 50.48,
+        "is_at_risk": 0.6
+      },
+      "1": {
+        "avg_weekly_hours": 20.44,
+        "total_hours": 245.26,
+        "study_consistency": 0.8,
+        "active_weeks": 11.96,
+        "recent_4w_hours": 91.94,
+        "hours_trend": 0.65,
+        "focus_mean": 4.27,
+        "subject_balance": 0.99,
+        "quiz_mean": 85.5,
+        "quiz_latest_mean": 84.8,
+        "quiz_best_mean": 88.29,
+        "quiz_trend": 0.05,
+        "topics_attempted": 26.4,
+        "topics_mastered": 23.0,
+        "weak_topic_count": 3.4,
+        "retry_rate": 2.01,
+        "average_mark": 84.1,
+        "is_at_risk": 0.0
+      },
+      "2": {
+        "avg_weekly_hours": 15.56,
+        "total_hours": 186.72,
+        "study_consistency": 0.64,
+        "active_weeks": 11.13,
+        "recent_4w_hours": 66.82,
+        "hours_trend": 0.35,
+        "focus_mean": 3.95,
+        "subject_balance": 0.99,
+        "quiz_mean": 77.96,
+        "quiz_latest_mean": 77.45,
+        "quiz_best_mean": 81.54,
+        "quiz_trend": 0.09,
+        "topics_attempted": 24.11,
+        "topics_mastered": 18.05,
+        "weak_topic_count": 6.05,
+        "retry_rate": 2.0,
+        "average_mark": 73.09,
+        "is_at_risk": 0.03
+      },
+      "3": {
+        "avg_weekly_hours": 11.38,
+        "total_hours": 136.59,
+        "study_consistency": 0.57,
+        "active_weeks": 10.92,
+        "recent_4w_hours": 56.13,
+        "hours_trend": 0.61,
+        "focus_mean": 3.33,
+        "subject_balance": 0.98,
+        "quiz_mean": 35.41,
+        "quiz_latest_mean": 35.18,
+        "quiz_best_mean": 38.09,
+        "quiz_trend": 0.2,
+        "topics_attempted": 20.23,
+        "topics_mastered": 0.54,
+        "weak_topic_count": 19.69,
+        "retry_rate": 1.58,
+        "average_mark": 41.92,
+        "is_at_risk": 0.85
+      }
+    },
+    "names": {
+      "1": "Consistent high achievers",
+      "2": "Steady improvers",
+      "0": "Middle of the pack",
+      "3": "Disengaged, needs intervention"
+    }
+  },
+  "n_students": 200,
+  "n_at_risk": 40
+}

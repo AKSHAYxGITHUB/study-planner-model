@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#edebe7"
+backgroundColor = "#111110"
+secondaryBackgroundColor = "#1f1e1c"
+textColor = "#edebe7"
+font = "sans serif"
+borderColor = "#2c2b28"
+dataframeBorderColor = "#272624"
+baseRadius = "8px"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+headless = true
